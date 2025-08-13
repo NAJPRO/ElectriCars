@@ -20,6 +20,9 @@ ElectriCars est une plateforme web moderne dédiée aux véhicules électriques 
 
 ### Installation des dépendances
 ```bash
+ npm install three --registry=https://registry.npmmirror.com
+``
+```bash
 npm install
 ```
 
